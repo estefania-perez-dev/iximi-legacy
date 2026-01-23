@@ -4,6 +4,8 @@
 
 **Blockchain Certification for Indigenous Mexican Textiles**
 
+[![GitHub Actions CI](https://github.com/estefania-perez-dev/iximi-legacy/actions/workflows/ci.yml/badge.svg)](https://github.com/estefania-perez-dev/iximi-legacy/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/estefania-perez-dev/iximi-legacy/actions/workflows/codeql.yml/badge.svg)](https://github.com/estefania-perez-dev/iximi-legacy/actions/workflows/codeql.yml)
 [![GitHub Stars](https://img.shields.io/github/stars/estefania-perez-dev/iximi-legacy?style=social)](https://github.com/estefania-perez-dev/iximi-legacy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
