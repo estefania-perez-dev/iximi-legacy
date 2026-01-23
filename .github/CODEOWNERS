@@ -1,0 +1,18 @@
+# This file defines who is responsible for code in this repository
+# Users and teams are referenced by their GitHub usernames
+
+# Global owner
+* @estefania-perez-dev
+
+# Specific directory ownership
+/.github/ @estefania-perez-dev
+/frontend/ @estefania-perez-dev
+/backend/ @estefania-perez-dev
+/contracts/ @estefania-perez-dev
+/docs/ @estefania-perez-dev
+
+# Documentation files
+README.md @estefania-perez-dev
+CONTRIBUTING.md @estefania-perez-dev
+CHANGELOG.md @estefania-perez-dev
+LICENSE @estefania-perez-dev
