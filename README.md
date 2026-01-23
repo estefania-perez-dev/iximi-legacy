@@ -4,7 +4,7 @@
 
 **Blockchain Certification for Indigenous Mexican Textiles**
 
-[![GitHub Stars](https://img.shields.io/github/stars/estefania-perez/iximi-legacy?style=social)](https://github.com/estefania-perez/iximi-legacy)
+[![GitHub Stars](https://img.shields.io/github/stars/estefania-perez-dev/iximi-legacy?style=social)](https://github.com/estefania-perez-dev/iximi-legacy)
 [![License: MIT](https://img.shields.io/badge/License-MIT-purple.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 [![Twitter Follow](https://img.shields.io/twitter/follow/IximiLegacy?style=social)](https://twitter.com/IximiLegacy)
@@ -126,7 +126,7 @@ Fair Compensation
 ## 🚀 Quick Start
 ```bash
 # Clone repository
-git clone https://github.com/estefania-perez/iximi-legacy.git
+git clone https://github.com/estefania-perez-dev/iximi-legacy.git
 
 # Install dependencies
 cd iximi-legacy
@@ -187,7 +187,7 @@ Founder, IXIMI Legacy
 - 📧 Email: lionslawlegacy@gmail.com
 - 🐦 Twitter: [@IximiLegacy](https://twitter.com/IximiLegacy)
 - 💼 LinkedIn: [Your Profile]
-- 🐙 GitHub: [@estefania-perez](https://github.com/estefania-perez)
+- 🐙 GitHub: [@estefania-perez-dev](https://github.com/estefania-perez-dev)
 
 ---
 
