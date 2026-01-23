@@ -1,0 +1,25 @@
+name: CI/CD Pipeline
+
+on:
+push:
+branches: [ main ]
+pull_request:
+branches: [ main ]
+workflow_dispatch:  # Para ejecución manual
+
+jobs:
+test:
+name: "🧪 Tests en Entorno Testing"
+runs-on: ubuntu-latest
+environment: primera
+strategy:
+matrix:
+node-version: [18.x]
+
+deploy:
+name: "🚀 Despliegue a Producción"
+runs-on: ubuntu-latest
+environment: segunda
+needs: test
+if: github.event_name == 'workflow_dispatch' || github.ref == 'refs/heads/main'
+

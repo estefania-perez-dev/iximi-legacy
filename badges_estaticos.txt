@@ -1,8 +1,0 @@
-<!-- BADGES ESTÁTICOS - MISMOS COLORES Y ESTILOS -->
-[![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)](https://github.com/features/actions)
-[![CodeQL](https://img.shields.io/badge/CodeQL-0088CC?style=for-the-badge&logo=github&logoColor=white)](https://codeql.github.com)
-[![GitHub Stars](https://img.shields.io/github/stars/estefania-perez-dev/iximi-legacy?style=for-the-badge&logo=github&logoColor=white)](https://github.com/estefania-perez-dev/iximi-legacy/stargazers)
-[![MIT License](https://img.shields.io/badge/License-MIT-8A2BE2?style=for-the-badge&logo=open-source-initiative&logoColor=white)](LICENSE)
-[![PRs Welcome](https://img.shields.io/badge/PRs-Welcome-2E8B57?style=for-the-badge&logo=git&logoColor=white)](CONTRIBUTING.md)
-[![Twitter Follow](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/IximiLegacy)
-[![Blockchain Ready](https://img.shields.io/badge/Blockchain-Ready-FF6B35?style=for-the-badge&logo=ethereum&logoColor=white)](https://polygon.technology)
